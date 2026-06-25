@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="container navbar">
+        <div class="logo">SmartFlow</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="section">
+
+<h1 align="center">Registration Form</h1>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>Phone Number</label>
+<input type="tel" pattern="[0-9]{10}" required>
+
+<label>Date</label>
+<input type="date" required>
+
+<label>Choose Plan</label>
+<select required>
+    <option value="">Select</option>
+    <option>Basic</option>
+    <option>Pro</option>
+    <option>Enterprise</option>
+</select>
+
+<label>Gender</label><br>
+
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+
+<br><br>
+
+<label>Interests</label><br>
+
+<input type="checkbox"> Web Development
+<input type="checkbox"> AI
+<input type="checkbox"> Cloud
+
+<br><br>
+
+<label>Message</label>
+
+<textarea rows="5"></textarea>
+
+<br>
+
+<button type="submit">Submit</button>
+
+<button type="reset">Reset</button>
+
+</form>
+
+</section>
+
+<footer>
+    <p>Contact SmartFlow</p>
+</footer>
+
+</body>
+</html>
